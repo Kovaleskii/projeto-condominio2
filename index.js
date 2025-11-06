@@ -1275,12 +1275,6 @@ app.post("/registrarManutencao", function(req, res) {
 
         console.log("Manutenção registrada com sucesso!");
         res.redirect("/");  
+        });
     });
-});
-
-
-
-
-app.listen(8083, function(){
-    console.log("Servidor rodando na url http://localhost:8083");
-});
+module.exports = app;
